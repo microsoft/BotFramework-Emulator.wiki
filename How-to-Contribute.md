@@ -48,7 +48,7 @@ TODO: Document debugging of render process using VSCode & the [Debugger for Chro
 
 **Main Process**
 
-This is a Node.JS process, and can be debugged directly from VSCode. With the project open in VSCode, press `F5` to start the application and attach to the Node debugging facility.
+This is a Node.JS process, and can be debugged directly from VSCode. With the project open in VSCode, press `F5` to start the application and attach to the Node debugger.
 
 ## Pull Requests
 
