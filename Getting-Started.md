@@ -28,9 +28,13 @@ If you have registered your bot with the Bot Framework, you can retrieve its end
 
 ## Connect to an Azure Bot App
 
-This scenario is similar the remotely hosted scenario, but there are extra steps involved in discovering your bot's endpoint value.
+This scenario is similar the remotely hosted scenario, but there are extra steps involved in discovering your bot's endpoint:
+
+* step one
 
 [screenshot]
+
+Learn more about [Azure Bot Apps](https://docs.botframework.com/en-us/azure-bot-service/).
 
 ## Troubleshooting
 
