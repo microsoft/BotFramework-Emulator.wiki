@@ -1,5 +1,3 @@
-# Getting Started
-
 ## Overview
 
 In general, here are the steps to get the emulator and your bot communicating:
