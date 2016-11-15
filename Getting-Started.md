@@ -24,7 +24,7 @@ This scenario is similar to the localhost scenario, but with two additional requ
 
 [screenshot]
 
-If you registered your bot with the Bot Framework, you can retrieve endpoint and appId from its registration page. If you do not already know the MSA password of your bot, a new one can be generated from the registration page.
+If you registered your bot with the Bot Framework, you can retrieve endpoint and MSA appId from its registration page. If you do not already know the MSA password of your bot, a new one can be generated from the registration page.
 
 ## Connect to an Azure Bot App
 
