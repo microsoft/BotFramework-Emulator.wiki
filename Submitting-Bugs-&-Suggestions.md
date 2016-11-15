@@ -7,7 +7,7 @@ If your issue is a question consider asking it on Stack Overflow using the tag `
 
 ## Writing Great Issues and Suggestions
 * Provide reproducible steps, what the result of the steps was, and what you would have expected to happen.
-* Always file a single issue per problem and feature request. Do not list multiple issues or requests in the same bug.
+* Always file a single bug or feature request per issue. Do not list multiple issues or requests in the same bug.
 * Do not add your issue as a comment to an existing issue unless it's for the identical input. Many issues look similar, but have different causes.
 * Include a screenshot or animated GIF.
 
