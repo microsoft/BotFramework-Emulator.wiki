@@ -4,7 +4,7 @@ There are many ways to contribute to the Bot Framework Emulator project: reporti
 ## Build and Run from Source
 
 ### Prerequisites
-Bot Framework Emulator development requires that you install [git](https://git-scm.com) and [Node.JS](https://nodejs.org/en/) (at least `v6.x`).
+Bot Framework Emulator development requires that you install [git](https://git-scm.com) and [Node.JS](https://nodejs.org/).
 
 ### Clone and Build
 Clone the repo
@@ -13,7 +13,7 @@ git clone https://github.com/Microsoft/BotFramework-Emulator.git
 cd BotFramework-Emulator
 ```
 
-Install packages
+Install Node packages
 ```
 npm install
 ```
@@ -50,3 +50,8 @@ TODO: Document debugging of render process using VSCode & the [Debugger for Chro
 
 This is a NodeJS process, and can be debugged directly from VSCode. With the project open in VSCode, press `F5` to start the application and attach to the Node debugging facility.
 
+## Pull Requests
+
+Before you can accept a pull request from you, you must agree to the [Contributor License Agreement (CLA)](../Contributor-License-Agreement). It is an automated process and you only need to do this once.
+
+To enable us to quickly review and accept your pull requests, always create one pull request per issue and link the issue in the pull request. Never merge multiple requests in one unless they have the same root cause. Keep code changes as small as possible. Avoid pure formatting changes to code that has not been modified otherwise.
