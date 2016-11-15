@@ -3,7 +3,7 @@ The Bot Framework Emulator project tracks issues and feature requests using [Git
 ## Before Submitting an Issue
 First, please do a search in open issues to see if the issue or feature request has already been filed. If there is an existing issue, add your comments to that issue.
 
-If your issue is a question consider asking it on Stack Overflow using the tag `botbuilder`.
+If your issue is a question consider asking it on Stack Overflow using the tag `botframework`.
 
 ## Writing Great Issues and Suggestions
 * Provide reproducible steps, what the result of the steps was, and what you would have expected to happen.
