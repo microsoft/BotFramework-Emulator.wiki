@@ -10,6 +10,6 @@ If your issue is a question consider asking it on Stack Overflow using the tag `
 * Do not list multiple issues or requests in the same bug.
 * Do not add your issue as a comment to an existing issue unless it's for the identical input. Many issues look similar, but have different causes.
 * Provide reproducible steps, what the result of the steps was, an what you would have expected.
-* Screenshot or animated GIF
+* Include a screenshot or animated GIF.
 
 Don't feel bad if we can't reproduce the issue and ask you for more information!
