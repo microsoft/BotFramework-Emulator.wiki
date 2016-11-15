@@ -18,7 +18,7 @@ To connect, enter your bot's endpoint into the address bar and click on the Conn
 
 ## Connect to a bot hosted remotely
 
-This scenario is similar to the localhost scenario, but with two new requirements:
+This scenario is similar to the localhost scenario, but with two additional requirements:
 * You will need to enter your bot's MSA appId and password.
 * You must run tunneling software so that the remotely hosted bot can reply to you. Read up on network tunnel configuration: [Tunneling (ngrok)](./Tunneling-(ngrok))
 
