@@ -2,6 +2,11 @@
 There are many ways to contribute to the Bot Framework Emulator project: reporting issues, submitting pull requests, and creating suggestions.
 
 ## Build and Run from Source
+
+### Prerequisites
+Bot Framework Emulator development requires that you install [git](https://git-scm.com) and [Node.JS](https://nodejs.org/en/) (at least `v6.x`).
+
+### Clone and Build
 Clone the repo
 ```
 git clone https://github.com/Microsoft/BotFramework-Emulator.git
@@ -22,3 +27,26 @@ Run
 ```
 npm run start
 ```
+
+**Development in Visual Studio Code**
+
+With the project open in VSCode:
+
+* `Ctrl+Shift+B`: build the project
+* `F5`: debug the project
+
+### Debugging
+The Bot Framework Emulator has a multi-process architecture, meaning different parts of the app run in different processes.
+
+These instructions are in some cases specific to [Visual Studio Code](https://code.visualstudio.com).
+
+**Render Process**
+
+When you build and run the application locally, the Chrome Developer Tools are available in the app. They can be accessed by pressing `Ctrl+Shift+I`. Render process code can be debugged from within this tool.
+
+TODO: Document debugging of render process using VSCode & the [Debugger for Chrome](https://marketplace.visualstudio.com/items/msjsdiag.debugger-for-chrome) extension.
+
+**Main Process**
+
+This is a NodeJS process, and can be debugged directly from VSCode. With the project open in VSCode, press `F5` to start the application and attach to the Node debugging facility.
+
