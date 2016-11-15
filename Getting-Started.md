@@ -10,7 +10,7 @@ Here are the general steps required to get the emulator and your bot communicati
 
 When developing a bot using the [BotBuilder SDK](https://github.com/Microsoft/BotBuilder), the default endpoint for local debugging is `http://localhost:3978/api/messages`. This is where the bot will be listening for messages when hosted locally.
 
-For localhost debugging you will not typically need to enter MSA appId or password, although it is supported of your bot requires it.
+For localhost debugging you will not typically need to enter MSA appId or password, although it is supported if your bot requires it.
 
 To connect, enter your bot's endpoint into the address bar and click on the Connect button:
 
@@ -18,9 +18,11 @@ To connect, enter your bot's endpoint into the address bar and click on the Conn
 
 ## Connect to a bot hosted remotely
 
-This scenario is similar to the localhost scenario, but you will need to entier bot's MSA appId and password:
+This scenario is similar to the localhost scenario, but you will need to enter your bot's MSA appId and password:
 
 [screenshot]
+
+If you have registered your bot with the Bot Framework, you can retrieve its endpoint and appId from the registration page. If you do not already know the MSA password of your bot, a new one can be generated from the registration page.
 
 ## Connect to an Azure Bot App
 
