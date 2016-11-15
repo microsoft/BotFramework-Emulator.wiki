@@ -3,7 +3,7 @@ __Project__
 * [Building & Running](./Building-&-Running)
 
 __Contributing__
-* [Submitting Bugs and Suggestions](./Submitting-Bugs-and-Suggestions)
+* [Submitting Bugs and Suggestions](./Submitting-Bugs-&-Suggestions)
 * [Submitting Pull Requests](./Submitting-Pull-Requests)
 
 __Documentation__
