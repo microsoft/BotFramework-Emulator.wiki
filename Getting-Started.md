@@ -18,11 +18,13 @@ To connect, enter your bot's endpoint into the address bar and click on the Conn
 
 ## Connect to a bot hosted remotely
 
-This scenario is similar to the localhost scenario, but you will need to enter your bot's MSA appId and password:
+This scenario is similar to the localhost scenario, but with two new requirements:
+* You will need to enter your bot's MSA appId and password.
+* You must run tunneling software so that the remotely hosted bot can reply to you. Read up on network tunnel configuration: [Tunneling (ngrok)](./Tunneling-(ngrok))
 
 [screenshot]
 
-If you have registered your bot with the Bot Framework, you can retrieve its endpoint and appId from the registration page. If you do not already know the MSA password of your bot, a new one can be generated from the registration page.
+If you have registered your bot with the Bot Framework, you can retrieve its endpoint and appId from its registration page. If you do not already know the MSA password of your bot, a new one can be generated from the registration page.
 
 ## Connect to an Azure Bot App
 
