@@ -1,6 +1,6 @@
 __Project__
 * [Roadmap](./Roadmap)
-* [Building & Running](./Roadmap)
+* [Building & Running](./Building-&-Running)
 
 __Contributing__
 * [Submitting Bugs and Suggestions](./Submitting-Bugs-and-Suggestions)
