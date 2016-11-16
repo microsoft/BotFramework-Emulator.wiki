@@ -14,7 +14,9 @@ For localhost debugging you will not typically need to enter MSA appId or passwo
 
 To connect, enter your bot's endpoint into the address bar and click on the Connect button:
 
-[screenshot]
+<p align="center">
+    <img alt="Connect_Localhost" src="https://github.com/Microsoft/BotFramework-Emulator/wiki/content/Connect_Localhost_Credentials.png" style="max-width:600px;" />
+</p>
 
 ## Connect to a bot hosted remotely
 
