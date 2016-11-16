@@ -17,7 +17,8 @@ The Bot Framework Emulator integrates tightly with ngrok and can launch it for y
 
 [screenshot]
 
-If you've followed these steps but the emulator is not able to launch ngrok, ensure you have ngrok version `2.1.18` or later. Earlier versions of ngrok have been known to be incompatible.
+If you've followed these steps but the emulator is not able to launch ngrok, ensure you have ngrok version `2.1.18` or later.
+Earlier versions have been known to be incompatible.
 
 To check ngrok's version, from the command line:
 ```
