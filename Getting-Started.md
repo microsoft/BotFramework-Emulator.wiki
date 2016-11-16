@@ -32,7 +32,7 @@ If you registered your bot with the Bot Framework, you can retrieve endpoint and
 
 This scenario is similar the remotely hosted scenario, but there are extra steps involved in discovering your bot's endpoint:
 
-* step one
+* When you create an Azure Bot Service, a registration for it is created with the Bot Framework. Your endpoint can be found on your bot's registration page on the [Bot Framework Dev Portal](https://dev.botframework.com).
 
 [screenshot]
 
@@ -41,3 +41,4 @@ Learn more about [Azure Bot Services](https://docs.botframework.com/en-us/azure-
 ## Troubleshooting
 
 _TODO_
+
