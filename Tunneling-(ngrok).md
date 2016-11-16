@@ -27,5 +27,5 @@ ngrok -v
 ## Using Alternate Tunneling Software
 
 On the emulator's App Settings dialog you are able to set a custom Callback URL. The Callback URL is the endpoint there the bot sends you reply messages.
-When ngrok is configured, it controls this value. When ngrok is not configured, the Callback URL defaults to `http://localhost:9002`, but you can change it if necessary to use an endpoint specified by your alternate tunneling software.
+When ngrok is configured, it controls this value. When ngrok is not configured, the Callback URL defaults to `http://localhost:9002`, but you can change it if necessary to an endpoint specified by your alternate tunneling software.
 
