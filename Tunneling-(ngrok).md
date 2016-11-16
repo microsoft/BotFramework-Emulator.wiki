@@ -9,7 +9,7 @@ The Bot Framework Emulator integrates tightly with ngrok and can launch it for y
 ## Installing & Configuring ngrok
 
 1. Download the [ngrok](https://ngrok.com) executable to your local machine
-2. Configure its path in the emulator's App Settings dialog
+2. Configure the path to ngrok in the emulator's App Settings dialog
 
 [screenshot]
 
