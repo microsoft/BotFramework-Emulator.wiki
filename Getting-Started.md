@@ -1,5 +1,5 @@
 ## General steps to get up and running
-* Download and run the Bot Framework Emulator. See instructions for downloading [here].(https://github.com/Microsoft/BotFramework-Emulator/blob/master/README.md#download)
+* Download and run the Bot Framework Emulator. See instructions for downloading [here](https://github.com/Microsoft/BotFramework-Emulator/blob/master/README.md#download).
 * Enter your bot's endpoint into the emulator's address bar. This value differs by hosting environment. See sections below for specific scenarios.
 * If your bot is running with Microsoft Account (MSA) credentials, enter these credentials too.
 * If your bot is hosted remotely, ensure that `ngrok` tunneling software is installed and configured. The Bot Framework Emulator is tightly integrated with ngrok and can launch it for you when needed. Learn more about what ngrok is, how the emulator utilizes ngrok, and how to configure it: [Tunneling (ngrok)](./Tunneling-(ngrok)).
