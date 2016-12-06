@@ -1,0 +1,1 @@
+Welcome to the Bot Framework Emulator wiki! Choose from the sidebar:
