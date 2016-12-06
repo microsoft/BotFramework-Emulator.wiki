@@ -1,6 +1,3 @@
-__Project__
-* [[Roadmap]]
-
 __Documentation__
 * [[Getting Started]]
 * [[Tunneling (ngrok)]]
