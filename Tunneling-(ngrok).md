@@ -24,12 +24,3 @@ To check ngrok's version, from the command line:
 ```
 ngrok -v
 ```
-
-## Alternate Tunneling Software
-
-If you do not wish to utilize the ngrok integration, you can still connect to bots running remotely.
-This is done by configuring the emulator's Callback URL. The Callback URL is the endpoint where the bot sends you reply messages.
-When ngrok integration is enabled, this value is read-only (because it is controlled by ngrok). When ngrok integration is not enabled, this value defaults to `http://localhost:9002`,
-but you can change it to point to the endpoint provided by your alternate tunneling software.
-
-[screenshot]
