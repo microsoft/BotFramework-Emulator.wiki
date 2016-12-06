@@ -2,7 +2,7 @@ If you're running the Bot Framework Emulator behind a firewall or other network 
 
 Computers running behind firewalls and home routers are not able to accept ad-hoc incoming requests from the outside world.
 Tunneling software provides a way around this by creating a bridge from outside the firewall to your local machine.
-[ngrok](https://ngrok.com), developed by [Alan Shreve](https://inconshreveable.com/), is an example of such tunneling software.
+[ngrok](https://ngrok.com), developed by [inconshreveable](https://inconshreveable.com/), is an example of such tunneling software.
 
 The Bot Framework Emulator integrates tightly with ngrok and can launch it for you when it is needed.
 
