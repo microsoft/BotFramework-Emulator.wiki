@@ -37,7 +37,7 @@ With the project folder open in VSCode:
 ### Debugging
 The Bot Framework Emulator has a multi-process architecture, meaning different parts of the app run in different processes.
 
-These instructions are in some cases specific to [Visual Studio Code](https://code.visualstudio.com).
+The following instructions are in some cases specific to [Visual Studio Code](https://code.visualstudio.com).
 
 **Render Process**
 
