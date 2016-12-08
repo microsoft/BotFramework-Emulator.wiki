@@ -1,4 +1,4 @@
-There are many ways to contribute to the Bot Framework Emulator project: reporting issues, submitting pull requests, and creating suggestions.
+There are many ways to contribute to the Bot Framework Emulator project: reporting issues, submitting pull requests, and logging suggestions for enhancement.
 
 ## Build and Run from Source
 
@@ -29,7 +29,7 @@ npm run start
 
 **Development in Visual Studio Code**
 
-With the project open in VSCode:
+With the project folder open in VSCode:
 
 * `Ctrl+Shift+B`: build the project
 * `F5`: debug the project
