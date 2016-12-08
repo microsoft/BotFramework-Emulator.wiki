@@ -41,7 +41,7 @@ The following instructions are in some cases specific to [Visual Studio Code](ht
 
 **Render Process**
 
-When you build and run the application locally, the Chrome Developer Tools are available in the app. They can be accessed by pressing `Ctrl+Shift+I`. Render process code can be debugged from within this tool.
+When you build and run the application locally, the Chrome Developer Tools are available in the app. They can be accessed with `Ctrl+Shift+I`. Render process code can be debugged from within this tool.
 
 TODO: Document debugging of render process using VSCode & the [Debugger for Chrome](https://marketplace.visualstudio.com/items/msjsdiag.debugger-for-chrome) extension.
 
