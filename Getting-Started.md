@@ -1,4 +1,5 @@
-## General steps to get up and running
+## Get up and running
+
 * Download and run the Bot Framework Emulator. See instructions for downloading [here](https://github.com/Microsoft/BotFramework-Emulator/blob/master/README.md#download).
 * Enter your bot's endpoint into the emulator's address bar. This value differs by hosting environment. See sections below for specific scenarios.
 * If your bot is running with Microsoft Account (MSA) credentials, enter these credentials too.
