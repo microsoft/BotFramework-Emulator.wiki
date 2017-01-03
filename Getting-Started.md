@@ -4,7 +4,6 @@
 * Enter your bot's endpoint into the emulator's address bar. This value differs by hosting environment. See sections below for specific scenarios.
 * If your bot is running with Microsoft Account (MSA) credentials, enter these credentials too.
 * If your bot is hosted remotely, ensure that `ngrok` tunneling software is installed and configured. The Bot Framework Emulator is tightly integrated with ngrok and can launch it for you when needed. Learn more about what ngrok is, how the emulator utilizes ngrok, and how to configure it: [Tunneling (ngrok)](./Tunneling-(ngrok)).
-* If you prefer to use alternate tunneling software, you may configure a custom `Callback URL` in the emulator's App Settings dialog.
 
 ## Connect to a bot running on localhost
 
