@@ -49,6 +49,13 @@ TODO: Document debugging of render process using VSCode & the [Debugger for Chro
 
 This is a Node.JS process, and can be debugged directly from VSCode. With the project open in VSCode, press `F5` to start the application and attach to the Node debugger.
 
+### Running Tests
+
+* `npm run test:startbot`: Starts TestBot, which the integration tests use.
+* `npm run test`: Runs all tests. Expects TestBot to be running.
+* `npm run test:unit`: Runs unit tests.
+* `npm run test:integration`: Runs integration tests. Expects TestBot to be running.
+
 ## Pull Requests
 
 Before we can accept a pull request from you, you must agree to the [Contributor License Agreement (CLA)](./Contributor-License-Agreement). It is an automated process and you only need to do this once.
