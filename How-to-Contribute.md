@@ -51,6 +51,7 @@ This is a Node.JS process, and can be debugged directly from VSCode. With the pr
 
 ### Running Tests
 
+The dependecies for running tests must be installed by navigating to the `tests` directory and running `npm install`. You can then use the following commands in the `tests` directory to run the tests.
 * `npm run test:startbot`: Starts TestBot, which the integration tests use.
 * `npm run test`: Runs all tests. Expects TestBot to be running.
 * `npm run test:unit`: Runs unit tests.
