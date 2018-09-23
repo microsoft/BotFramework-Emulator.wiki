@@ -1,8 +1,7 @@
 __Documentation__
 * [[Getting Started]]
 * [[Tunneling (ngrok)]]
+* [[Inspectors]]
+* [[Chat files & transcripts]]
+* [[Bot settings]]
 
-__Contributing__
-* [[How to Contribute]]
-* [[Submitting Bugs & Suggestions]]
-* [[Contributor License Agreement]]
