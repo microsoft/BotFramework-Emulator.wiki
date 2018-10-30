@@ -32,13 +32,13 @@ If your bot is hosted remotely, ensure that `ngrok` tunneling software is instal
 If you already have a .bot file with your local endpoint service configuration, you can add your remote host configuration by adding a new endpoint.
 
 <p align="center">
-    <img alt="Connect_Localhost" src="./content/V4-Emulator-New-Endpoint.png" style="max-width:400px;" />
+    <img alt="Connect_Localhost" src="./content/V4-Emulator-New-Endpoint.png" style="max-width:300px;" />
 </p>
 
 For bots running on Azure Bot Service, you can **optionally** include the additional configuration settings.
 
 <p align="center">
-    <img alt="Connect_Localhost" src="./content/V4-Emulator-New-Bot-Configuration-ABS.png" style="max-width:400px;" />
+    <img alt="Connect_Localhost" src="./content/V4-Emulator-New-Bot-Configuration-ABS.png" style="max-width:300px;" />
 </p>
 
 Learn more about [Azure Bot Services](https://docs.botframework.com/en-us/azure-bot-service/).
