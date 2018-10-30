@@ -4,4 +4,6 @@ __Documentation__
 * [[Inspectors]]
 * [[Chat files and transcripts]]
 * [[Bot settings]]
+* [[Login to Azure]]
+* [[Managing services]]
 
