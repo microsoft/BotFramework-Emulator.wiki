@@ -13,7 +13,7 @@ To add a [LUIS.ai](https://luis.ai) service configuration, click on [+] under se
 - You can manually add the service by clicking on **add a LUIS app manually**. See [here](https://docs.microsoft.com/en-us/azure/cognitive-services/luis/luis-concept-keys#authoring-key) to learn more about finding relevant IDs and keys. 
 
 <p align="center">
-    <img alt="Connect_Localhost" src="./content/V4-Emulator-Add-service.png" style="max-width:300px;" />
+    <img alt="Connect_Localhost" src="./content/V4-Emulator-Add-service.PNG" style="max-width:300px;" />
 </p>
 
 ### QnA

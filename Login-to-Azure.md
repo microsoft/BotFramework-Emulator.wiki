@@ -15,7 +15,7 @@ To login,
 You can optionally have Emulator keep you signed in across Emulator application restarts. 
 
 <p align="center">
-    <img alt="Connect_Localhost" src="./content/V4-Emulator-Sign-In-Success.png" style="max-width:300px;" />
+    <img alt="Connect_Localhost" src="./content/V4-Emulator-Sign-In-Success.PNG" style="max-width:300px;" />
 </p>
 
 
