@@ -14,7 +14,7 @@ Microsoft Bot Framework Emulator is a cross-platform tool that helps you -
 * [[Getting Started]]
 * [[Tunneling (ngrok)]]
 * [[Inspectors]]
-* [[Chat files & transcripts]]
+* [[Chat files and transcripts]]
 * [[Bot settings]]
 
 ## Resources
