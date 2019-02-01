@@ -6,5 +6,6 @@ __Documentation__
 * [[Chat files and transcripts]]
 * [[Inspectors]]
 * [[Bot settings]]
+* [[Data Collection]]
 
 
