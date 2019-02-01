@@ -18,6 +18,7 @@ Microsoft Bot Framework Emulator is a cross-platform tool that helps you -
 * [[Chat files and transcripts]]
 * [[Inspectors]]
 * [[Bot settings]]
+* [[Data Collection]]
 
 ## Resources
 Bot Builder provides the most comprehensive experience for building conversation applications and includes the following SDKs and tools:
