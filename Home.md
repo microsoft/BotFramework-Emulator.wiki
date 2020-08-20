@@ -5,7 +5,7 @@
 </p>
 
 Microsoft Bot Framework Emulator is a cross-platform tool that helps you - 
-* Test and debug conversational bots built using [Microsoft BotBuilder](https://github.com/microsoft/botbuilder)
+* Test and debug conversational bots built using [Microsoft Bot Framework SDK](https://github.com/microsoft/botframework-sdk)
 * Connect to and keep track of services your bot depends on.
 * Refine LUIS and QnA Maker applications your bot depends on.
 
@@ -15,32 +15,25 @@ Microsoft Bot Framework Emulator is a cross-platform tool that helps you -
 * [[Tunneling (ngrok)]]
 * [[Login to Azure]]
 * [[Managing services]]
-* [[Chat files and transcripts]]
 * [[Inspectors]]
 * [[Bot settings]]
 * [[Data Collection]]
 
 ## Resources
-Bot Builder provides the most comprehensive experience for building conversation applications and includes the following SDKs and tools:
+Bot Framework provides the most comprehensive experience for building conversation applications and includes the following SDKs and tools:
 
-- Bot Builder V4 SDK
-    - [**C#** (stable release)](https://github.com/microsoft/botbuilder-dotnet)
-    - [**JS** (stable release)](https://github.com/microsoft/botbuilder-js)
-    - [**Java** (preview release)](https://github.com/microsoft/botbuilder-java)
-    - [**Python** (preview release)](https://github.com/microsoft/botbuilder-python).
-- Bot Framework Emulator 
-    - [Bot Framework **V4 Emulator** (preview release)](https://github.com/microsoft/botframework-emulator).
-    - [Bot Frameowrk **V3 Emulator** (stable release)](https://github.com/Microsoft/BotFramework-Emulator/releases/tag/v3.5.36)
-- Bot Builder CLI tools (**stable release**)
-    - [Chatdown CLI](https://github.com/Microsoft/botbuilder-tools/tree/master/packages/Chatdown)
-    - [MSBot CLI](https://github.com/Microsoft/botbuilder-tools/tree/master/packages/MSBot)
-    - [Ludown CLI](https://github.com/Microsoft/botbuilder-tools/tree/master/packages/Ludown)
-    - [LUIS CLI](https://github.com/Microsoft/botbuilder-tools/tree/master/packages/LUIS)
-    - [QnAMaker CLI](https://github.com/Microsoft/botbuilder-tools/tree/master/packages/QnAMaker)
+- [Bot Framework Tools]
+    - [Bot Framework Composer](https://github.com/Microsoft/BotFramework-Composer)
+    - [Bot Framework Emulator](https://github.com/microsoft/botframework-emulator)
+    - [Bot Framework CLI](https://github.com/microsoft/botframework-cli)
+    - [Bot Framework webchat](https://github.com/microsoft/botframework-webchat)
     - [Dispatch CLI](https://github.com/Microsoft/botbuilder-tools/tree/master/packages/Dispatch)
-    - [LuisGen CLI](https://github.com/Microsoft/botbuilder-tools/tree/master/packages/LUISGen)
-- Bot Framework webchat
-    - [Available here](https://github.com/microsoft/botframework-webchat)
+
+- Bot Framework V4 SDKs
+    - [SDK for C# Developers](https://github.com/microsoft/botbuilder-dotnet)
+    - [SDK for JavaScript/TypeScript Developers](https://github.com/microsoft/botbuilder-js)
+    - [SDK for Python Developers](https://github.com/microsoft/botbuilder-python)
+    - [SDK for Java Developers](preview release)](https://github.com/microsoft/botbuilder-java)
 
 
-Please see [here](https://aka.ms/BotBuilderOverview) for an overview of the end-to-end bot development workflow. To get started, you can create a bot with [Azure Bot Service](https://docs.microsoft.com/en-us/azure/bot-service/bot-service-quickstart?view=azure-bot-service-4.0). Click [here](https://account.azure.com/signup) if you need a trial Azure subscription. 
+Please see [here](https://aka.ms/BotBuilderOverview) for an overview of the end-to-end bot development workflow. To get started, you can create a bot with [Bot Framework Composer](https://docs.microsoft.com/en-us/composer/introduction). Click [here](https://account.azure.com/signup) if you need a trial Azure subscription. 
