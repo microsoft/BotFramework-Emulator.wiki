@@ -22,7 +22,7 @@ Microsoft Bot Framework Emulator is a cross-platform tool that helps you -
 ## Resources
 Bot Framework provides the most comprehensive experience for building conversation applications and includes the following SDKs and tools:
 
-- [Bot Framework Tools]
+- Bot Framework Tools
     - [Bot Framework Composer](https://github.com/Microsoft/BotFramework-Composer)
     - [Bot Framework Emulator](https://github.com/microsoft/botframework-emulator)
     - [Bot Framework CLI](https://github.com/microsoft/botframework-cli)
