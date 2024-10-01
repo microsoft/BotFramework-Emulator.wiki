@@ -1,6 +1,6 @@
 __Documentation__
 * [[Getting Started]]
-* [[Tunneling (ngrok)]]
+* [[Tunneling]]
 * [[Login to Azure]]
 * [[Managing services]]
 * [[Chat files and transcripts]]
