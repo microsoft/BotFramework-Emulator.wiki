@@ -1,6 +1,6 @@
 __Documentation__
 * [[Getting Started]]
-* [[Tunneling]]
+* [[Tunneling (Dev Tunnel]]
 * [[Login to Azure]]
 * [[Managing services]]
 * [[Chat files and transcripts]]
